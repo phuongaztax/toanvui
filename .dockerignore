@@ -1,0 +1,9 @@
+node_modules
+.next
+.git
+.env
+.env.*
+*.zip
+deploy
+tests
+.vscode

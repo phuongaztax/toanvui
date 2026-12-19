@@ -1,0 +1,41 @@
+# Toán Vui trên VPS azvps (thư mục /opt/toanvui): PostgreSQL riêng + web Next.js.
+# Mật khẩu CSDL ở /opt/toanvui/.env (cai-dat.sh tự sinh, chmod 600, không commit).
+# Web chỉ mở 127.0.0.1:8097 → Caddy dùng chung (/opt/caddy, giữ 80/443) chuyển math.soft-az.online vào đây.
+# Bảng được tạo tự động từ khoi-tao.sql khi volume còn trống (lần đầu).
+# KHÔNG chạy "docker compose down -v" (xóa sạch dữ liệu).
+name: toanvui
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: toanvui-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: toanvui
+      POSTGRES_DB: toanvui
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Thiếu POSTGRES_PASSWORD trong .env}
+      TZ: Asia/Ho_Chi_Minh
+    volumes:
+      - toanvui-pgdata:/var/lib/postgresql/data
+      - ./khoi-tao.sql:/docker-entrypoint-initdb.d/01-khoi-tao.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U toanvui -d toanvui"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    mem_limit: 150m
+
+  web:
+    image: toanvui-web:latest
+    container_name: toanvui-web
+    restart: unless-stopped
+    depends_on:
+      db: { condition: service_healthy }
+    environment:
+      DATABASE_URL: postgresql://toanvui:${POSTGRES_PASSWORD}@db:5432/toanvui
+    ports:
+      - "127.0.0.1:${WEB_PORT:-8097}:3000"
+    mem_limit: 250m
+
+volumes:
+  toanvui-pgdata:
+    name: toanvui-pgdata
