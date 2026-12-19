@@ -22,3 +22,6 @@ Thumbs.db
 .vscode-check/
 public/exports/
 *.zip
+
+# File tải từ arena (gói build tĩnh, trang tải)
+Tai-ToanVui.html
