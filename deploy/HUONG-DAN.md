@@ -1,5 +1,7 @@
 # Đưa Toán Vui lên VPS azvps (42.96.2.64) – https://math.soft-az.online
 
+**Đã chạy từ 2026-12-19.** VPS đã nâng lên 2 GB RAM. Bản sao Caddyfile trước khi sửa: `/opt/caddy/Caddyfile.bak-20261219-230044`. RAM đo trên VPS: web ~60 MB, CSDL ~40 MB.
+
 VPS dùng chung với Tiếng Anh A1, CoffeePOS, FCT, Payroll. Caddy dùng chung `/opt/caddy` giữ cổng 80/443. Không cài Nginx, không đụng container của dự án khác.
 
 | Thành phần | Giá trị |
