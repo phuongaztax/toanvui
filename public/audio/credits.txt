@@ -1,0 +1,7 @@
+Toán Vui — lời hướng dẫn tiếng Việt
+
+Lời thoại của ứng dụng được tổng hợp ngoại tuyến và chuyển sang định dạng MP3 bằng giọng Piper vi_VN-vais1000-medium (rhasspy/piper-voices).
+Mô hình: https://huggingface.co/rhasspy/piper-voices/tree/main/vi/vi_VN/vais1000/medium
+Dữ liệu huấn luyện: VAIS-1000 Vietnamese Speech Synthesis Corpus, https://ieee-dataport.org/documents/vais-1000-vietnamese-speech-synthesis-corpus
+Giấy phép của bộ dữ liệu: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/
+Không có dữ liệu hoặc tên của người học trong tệp âm thanh.

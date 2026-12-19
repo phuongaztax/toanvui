@@ -1,0 +1,137 @@
+.tool-work { padding-bottom: 24px; }
+.number-display { display: flex; align-items: center; justify-content: center; gap: 23px; min-height: 83px; }
+.number-display > div { display: flex; align-items: center; justify-content: center; gap: 12px; min-width: 86px; }
+.number-display strong { font-size: 53px; line-height: 1; padding-top: 6px; color: #1a4681; }
+.number-display span { font: 750 27px/1.2 var(--display); color: #5073a3; padding-top: 6px; }
+.number-display button { color: var(--blue-dark); background: #eaf4ff; }
+.number-display button:disabled { opacity: .4; }
+.column-1 { --digit-bg: #2294ff; --digit-text: #136ac9; --digit-light: #def3ff; }
+.column-10 { --digit-bg: #9666ef; --digit-text: #7540bb; --digit-light: #efe6ff; }
+.instrument-tools { display: flex; justify-content: center; align-items: center; gap: 8px; margin-top: 13px; }
+.instrument-tools button { display: inline-flex; align-items: center; justify-content: center; padding: 9px 14px; gap: 7px; border-radius: 13px; font-size: 15px; font-weight: 850; color: #49658c; }
+.instrument-tools button:disabled { opacity: .5; }
+.sample-values { display: flex; justify-content: center; align-items: center; gap: 10px; margin-top: 13px; padding-top: 19px; border-top: 1px solid #e2ecf8; }
+.sample-values > span { display: inline-flex; gap: 7px; align-items: center; margin-right: 7px; font-weight: 800; color: var(--text); }
+.sample-values button { display: inline-flex; justify-content: center; align-items: center; height: 42px; min-width: 49px; border-radius: 13px; font-size: 18px; color: var(--blue-dark); font-weight: 900; border: 1.5px solid #cce2ff; background: #eff7ff; }
+.sample-values button[aria-pressed=true] { background: var(--blue); color: white; border-color: var(--blue); }
+.instrument-space .guide-prompt { background: #fff2d7; }
+.instrument-space .guide-prompt > .art { width: 47px; height: 46px; }
+.tool-question { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 20px; }
+.tool-question h3 { font-size: 31px; }
+.tool-practice .number-display { min-height: 57px; }
+.tool-practice .number-display strong { font-size: 39px; }
+.tool-practice .dual-action { margin: 13px 0 7px; }
+.instrument-dialog .modal-content { padding: 26px; }
+.instrument-dialog .guide-disclaimer { margin: 10px 0 15px; text-align: center; }
+.instrument-dialog .primary { display: flex; margin-inline: auto; margin-bottom: 6px; font-size: 16px; min-height: 44px; }
+/* The gap on each wire is one bead high. Stacks shift together and
+   selected beads sit directly against the beam, never floating on the rod. */
+.soroban { --bead-height: 41px; --frame-width: 16px; width: min(100%, 432px); margin: auto; }
+.rod-labels { display: grid; grid-template-columns: 1fr 1fr; padding-inline: var(--frame-width); margin-bottom: 9px; }
+.rod-labels > div { font-size: 16px; font-weight: 850; color: #42608a; display: flex; align-items: center; justify-content: center; gap: 8px; }
+.rod-labels b { display: inline-grid; place-items: center; font-size: 17px; font-weight: 900; color: #7441bf; background: #f0e8ff; width: 27px; height: 27px; border-radius: 8px; }
+.rod-labels > div + div b { background: #e0f2ff; color: #176cd1; }
+.soroban-frame { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); position: relative; padding: var(--frame-width); border-radius: 25px; background: linear-gradient(#ffd379 0%,#e59545 4%,#eb9849 96%, #da8032); box-shadow: 0 5px 0 #ac5727, 0 9px 14px #99521226, inset 2px 2px 3px #fff6cb, inset -3px -3px 4px #b86120; margin-bottom: 18px; }
+.soroban-frame::before { content: ""; position: absolute; inset: var(--frame-width); border-radius: 9px; background: linear-gradient(105deg,#fff7e7,#fffdf4); box-shadow: 0 -3px 1px #a9592a, inset 0 4px 9px #bb6b2533, 0 2px 1px #fff2ac; }
+.soroban-column { position: relative; }
+.soroban-column::before { content: ""; position: absolute; inset: 0 calc(50% - 5px); background: linear-gradient(90deg, #ab582d, #e6a556 45%, #a64e23); box-shadow: 3px 0 2px #83470010; }
+.soroban-upper, .soroban-lower { position: relative; }
+.soroban-upper { height: calc(2 * var(--bead-height)); }
+.soroban-lower { height: calc(5 * var(--bead-height)); }
+.reckoning-beam { height: 14px; position: relative; background: linear-gradient(#e89b4a,#c57131); box-shadow: inset 0 2px 1px #ffd486, inset 0 -2px #8c451d, 0 3px 3px #813c1521; }
+.column-1 .reckoning-beam::after { content: ""; position: absolute; inset: 3px calc(50% - 4px); border-radius: 50%; background: #67361c; }
+.bead-control { display: flex; align-items: center; justify-content: center; position: absolute; left: 5%; width: 90%; height: var(--bead-height); border-radius: 14px; transition: translate .19s ease-out; touch-action: none; cursor: grab; user-select: none; }
+.bead-control:active { cursor: grabbing; }
+.bead-control.lower[aria-pressed=false], .bead-control.upper[aria-pressed=true] { translate: 0 100%; }
+.bead-control span { width: min(84%, 108px); height: 98%; border-radius: 46% 46% 43% 43% / 49%; display: grid; place-items: center; font-size: 18px; line-height: 1; font-weight: 950; color: var(--digit-text); background: linear-gradient(#fff, var(--digit-light) 40%,color-mix(in srgb, var(--digit-bg) 35%, white)); box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--digit-bg) 42%, white), inset 0 -4px 3px #15497418, 0 2px 2px #20517116; transition: color .19s, background .19s, scale .17s; }
+.bead-control[aria-pressed=true] span { color: white; background: linear-gradient(color-mix(in srgb, var(--digit-bg) 44%, white), var(--digit-bg) 43%, var(--digit-text)); text-shadow: 0 1px 1px #06408078; box-shadow: inset 0 -3px 1px #0e366038, inset 0 2px 0 #ffffff73, 0 1px 2px #13183d21; }
+.bead-control.upper { --digit-light: #ffead0; --digit-text: #ac4e10; --digit-bg: #ff8b29; }
+/* Back of the hands as seen by the learner, thumbs pointing inward. */
+.finger-board { display: flex; gap: 14px; justify-content: center; align-items: stretch; }
+.hand-group { padding: 15px 10px 0; border-radius: 23px; display: flex; align-items: center; justify-content: flex-end; flex-direction: column; width: min(47%, 282px); overflow: hidden; background: linear-gradient(155deg, color-mix(in srgb,var(--digit-light) 50%,white),var(--digit-light)); border: 1px solid color-mix(in srgb,var(--digit-bg) 20%,white); }
+.hand-caption { text-align: center; color: var(--digit-text); font-size: 15px; font-weight: 800; line-height: 1.4; }
+.hand-caption strong { display: block; font-size: 22px; }
+.hand-drawing { width: 100%; aspect-ratio: 1 / 1.03; margin-top: 12px; position: relative; filter: drop-shadow(0 4px 3px #85562318); }
+.column-10 .hand-drawing { transform: scaleX(-1); }
+.hand-base { position: absolute; width: 76.5%; height: 48%; bottom: 10%; left: 21%; background: radial-gradient(ellipse at 60% 20%, #ffdfaa, #ffc378 75%); border-radius: 15% 17% 46% 46% / 20% 22% 68% 66%; box-shadow: inset 0 -4px 3px #e28b475c; }
+.hand-base::before { position: absolute; content: ""; left: 13%; top: 50%; width: 72%; height: 69%; background: linear-gradient(90deg,#ffc378,#ffcd8a 64%,#f5b264); border-radius: 35%; }
+.hand-base span { position: absolute; left: 9%; bottom: -32%; width: 80%; height: 42%; border-radius: 10% 10% 4% 4%; background: linear-gradient(90deg,var(--digit-bg), color-mix(in srgb, var(--digit-bg) 73%, white) 55%, var(--digit-bg)); border-top: 5px solid #ffffff9c; }
+.finger { position: absolute; width: 19.5%; height: 55%; bottom: 39%; display: flex; justify-content: center; align-items: end; border-radius: 40px; }
+.finger::before { content: ""; position: absolute; inset: 0 5% 23%; border-radius: 60px 60px 0 0; border: 2px dashed color-mix(in srgb,var(--digit-bg) 32%, white); border-bottom: 0; }
+.finger-1 { left: 20.7%; }
+.finger-2 { left: 40%; height: 60%; }
+.finger-3 { left: 59.3%; height: 55%; }
+.finger-4 { left: 78.5%; height: 46%; }
+.finger-5 { left: 8.2%; width: 19.6%; height: 38%; bottom: 23%; transform: rotate(-22deg); z-index: 1; }
+.finger-5:not(:disabled):active { transform: rotate(-22deg) scale(.97); }
+.finger-5 .digit-shape { border-radius: 50px 50px 40% 45%; }
+.digit-shape { position: relative; height: 100%; width: 92%; background: linear-gradient(90deg,#ffbd72,#ffdd9b 65%,#ffc37a); border-radius: 60px 60px 24% 24%; display: flex; justify-content: center; padding-top: 10%; transition: height .24s ease-out; box-shadow: inset 1px 3px 2px #ffebbf; }
+.digit-worth { position: relative; flex: none; align-self: flex-start; width: 84%; aspect-ratio: 1; display: grid; place-items: center; color: white; background: var(--digit-bg); border-radius: 50%; font-size: clamp(15px, 1.4vw, 19px); font-weight: 900; line-height: 1; box-shadow: 0 2px 1px #a55a2422; }
+.column-10 .digit-worth { transform: scaleX(-1); }
+.finger-5 .digit-worth { rotate: 22deg; }
+.finger[aria-pressed=false] .digit-shape { height: min(100%, 45%); background: linear-gradient(90deg, #ec9c55, #ffbd79 65%, #efa45f); border-radius: 38px 38px 25px 25px; box-shadow: inset 0 2px #ffe3aa, 0 4px 2px #a6612728; }
+.finger[aria-pressed=false] .digit-worth { color: #915322; background: #ffebcd; }
+.finger-5[aria-pressed=false] .digit-shape { height: 60%; }
+.finger-4[aria-pressed=false] .digit-shape { height: 51%; }
+.knuckles { position: absolute; bottom: 21%; left: 40%; width: 40%; height: 13%; display: flex; gap: 9%; justify-content: center; pointer-events: none; }
+.knuckles i { display: block; width: 4%; border-radius: 100%; height: 33%; background: #e8944f88; }
+.knuckles i:nth-child(3) { transform: rotate(18deg); }
+.knuckles i:first-child { transform: rotate(-18deg); }
+@media (hover:hover) {
+  .sample-values button:hover:not([aria-pressed=true]), .instrument-tools button:hover { background: #eaf4ff; color: var(--blue-dark); }
+  .bead-control:enabled:hover span { scale: 1.06; }
+  .finger:enabled:hover .digit-shape { filter: brightness(1.06); }
+}
+@media (max-width: 620px) {
+  .soroban { --bead-height: 36px; --frame-width: 13px; max-width: 365px; }
+  .soroban-frame { border-radius: 20px; }
+  .rod-labels > div { gap: 6px; font-size: 14px; }
+  .rod-labels b { font-size: 15px; height: 24px; width: 24px; }
+  .bead-control span { font-size: 17px; }
+  .number-display { min-height: 70px; gap: 13px; }
+  .number-display strong { font-size: 41px; }
+  .number-display span { font-size: 20px; }
+  .number-display > div { gap: 7px; min-width: 50px; }
+  .number-display .round-button { width: 37px; height: 37px; }
+  .number-display .round-button svg { width: 19px; }
+  .sample-values { padding-top: 14px; gap: 7px; margin-top: 8px; }
+  .sample-values > span { font-size: 14px; margin-right: 2px; }
+  .sample-values button { height: 37px; min-width: 37px; border-radius: 11px; font-size: 16px; }
+  .instrument-tools { margin-top: 9px; }
+  .instrument-tools button { font-size: 14px; padding-inline: 9px; }
+  .tool-question h3 { font-size: 24px; }
+  .tool-question > span { font-size: 13px; padding: 5px 8px; }
+  .tool-practice .number-display { min-height: 49px; }
+  .tool-practice .number-display strong { font-size: 34px; }
+  .instrument-dialog .modal-content { padding: 26px 14px 23px; }
+  .instrument-dialog .guide-disclaimer { font-size: 13px; }
+  .finger-board { gap: 6px; }
+  .hand-group { padding: 12px 0 0; width: 49%; border-radius: 16px; }
+  .hand-caption { font-size: 13px; }
+  .hand-caption strong { font-size: 18px; }
+  .digit-worth { font-size: clamp(10px, 3.1vw, 15px); }
+  .finger::before { border-width: 1.5px; }
+  .hand-drawing { aspect-ratio: .9; }
+  .hand-base { height: 46%; }
+}
+@media (max-height: 950px) and (min-width: 621px) {
+  .instrument-space .tool-work { padding-block: 20px; }
+  .instrument-space .hand-group { max-width: 242px; }
+  .instrument-space .number-display { min-height: 66px; }
+  .instrument-space .number-display strong { font-size: 43px; }
+  .instrument-space .soroban { --bead-height: 37px; --frame-width: 14px; }
+  .instrument-space .sample-values { margin-top: 7px; padding-top: 12px; }
+}
+@media (max-height: 790px) and (min-width: 621px) {
+  .instrument-space .soroban, .soroban { --bead-height: 35px; --frame-width: 13px; max-width: 395px; }
+  .number-display { min-height: 64px; }
+  .number-display strong { font-size: 43px; }
+  .tool-work { padding-block: 18px; }
+}
+@media (max-width: 365px) {
+  .number-display { gap: 8px; }
+  .number-display span { font-size: 17px; }
+  .sample-values > span svg { display: none; }
+  .soroban { --bead-height: 34px; }
+  .tool-question h3 { font-size: 21px; }
+}

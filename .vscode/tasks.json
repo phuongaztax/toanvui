@@ -1,0 +1,22 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Toán Vui: Chuẩn bị",
+      "type": "process",
+      "command": "node",
+      "args": ["scripts/prepare-local.mjs"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true }
+    },
+    {
+      "label": "Toán Vui: Dừng PostgreSQL Docker",
+      "type": "process",
+      "command": "docker",
+      "args": ["compose", "stop", "db"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": []
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+.source-dialog .source-archive { display: flex; align-items: center; gap: 14px; padding: 16px; margin-bottom: 21px; color: var(--blue-dark); background: var(--soft-blue); border-radius: 18px; }
+.source-dialog .source-archive strong { font-size: 21px; overflow-wrap: anywhere; }
+.source-dialog .source-archive p { font-size: 14px; color: var(--text); margin-top: 4px; }
+.source-dialog label { font-size: 16px; font-weight: 850; }
+.source-dialog input { display: block; width: 100%; margin-top: 8px; border: 2px solid var(--border); border-radius: 14px; padding: 12px; font-size: 16px; }
+.source-dialog input:focus { outline: none; border-color: var(--blue); }
+.source-dialog input[aria-invalid=true] { border-color: #ef827c; }
+.source-dialog [role=alert] { color: #b33243; font-size: 14px; margin-top: 8px; }
+.source-dialog .primary { width: 100%; text-decoration: none; }
+.source-dialog form .primary { margin-top: 18px; }
+.source-dialog .source-tip { display: flex; gap: 10px; font-size: 14px; margin-top: 22px; color: var(--muted); }
+.source-progress { text-align: center; color: var(--blue-dark); margin-top: 22px; }
+.source-progress progress { margin-bottom: 8px; }
+@media (max-width: 420px) {
+  .source-dialog .source-archive strong { font-size: 18px; }
+  .source-dialog input { font-size: 15px; padding-inline: 8px; }
+}

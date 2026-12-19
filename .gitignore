@@ -1,0 +1,24 @@
+# Dependencies and generated output
+node_modules/
+.next/
+out/
+build/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+*.log
+
+# Local configuration and private data
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.dump
+.DS_Store
+Thumbs.db
+
+# Local verification folders and packaged copies
+.vscode-check/
+public/exports/
+*.zip

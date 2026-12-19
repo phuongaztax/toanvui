@@ -1,0 +1,245 @@
+/* The IQ collection is separate from the preschool age-based progression. */
+.iq-icon { width: 100%; height: 100%; display: block; filter: drop-shadow(0 2px 2px #39529a18); }
+.method-nav { grid-template-columns: repeat(7, minmax(0, 1fr)); }
+.method-nav button { gap: 7px; }
+.method-nav .method-icon { width: 37px; height: 37px; }
+.method-nav .method-label strong { font-size: 17px; }
+.method-nav .method-label > span { font-size: 12px; }
+.practice-sheets-link { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+.library-shortcuts { gap: 13px; }
+.book-shortcut.iq-link, .book-shortcut.iq-link:hover { color: #126e59; background: #ddf7eb; }
+.book-shortcut .iq-icon { width: 30px; height: 30px; }
+.home-page .section-line .iq-link { display: none; }
+.tone-iq { --accent: #28b483; }
+.iq-library { padding-top: 34px; }
+.iq-age-tag, .iq-back, .iq-chapter-controls button, .iq-review, .iq-guide-button, .iq-source a { display: inline-flex; align-items: center; gap: 8px; font-weight: 850; color: var(--blue-dark); }
+.iq-back { font-size: 17px; padding-block: 8px; }
+.iq-age-tag { padding: 9px 17px; font-size: 15px; background: #e8f2ff; border-radius: 25px; }
+.iq-tone-1 { --light: #e3f1ff; --mid: #c7e5ff; --accent: #2880ee; --deep: #185aaa; }
+.iq-tone-2 { --light: #def9ee; --mid: #c5f5e0; --accent: #14b68c; --deep: #0e745f; }
+.iq-tone-3 { --light: #fff3d9; --mid: #ffe3ad; --accent: #f4a022; --deep: #945310; }
+.iq-tone-4 { --light: #f1e8ff; --mid: #e0d5ff; --accent: #9162f0; --deep: #693cbb; }
+.iq-tone-5 { --light: #ffe7f3; --mid: #ffd4e8; --accent: #e85d95; --deep: #a02c63; }
+.iq-tone-6 { --light: #e1f8ff; --mid: #bfecfb; --accent: #188fb9; --deep: #11628f; }
+.iq-tone-7 { --light: #edf9da; --mid: #daf3b8; --accent: #74b53e; --deep: #447823; }
+.iq-tone-8 { --light: #ffebdc; --mid: #ffdbc5; --accent: #ff8262; --deep: #b13f1d; }
+.iq-hero { position: relative; isolation: isolate; padding: 25px 36px; background: linear-gradient(115deg, var(--light, #dbf7f4), var(--mid, #d7eaff)); border-radius: 27px; display: flex; align-items: center; gap: 30px; overflow: hidden; }
+.iq-hero::before { content: ""; position: absolute; z-index: -1; inset: 0; background: radial-gradient(circle at 95% 0%,transparent 109px,#ffffff36 110px 139px,transparent 140px), radial-gradient(circle at 76% calc(100% + 75px),transparent 109px,#ffffff36 110px 139px,transparent 140px); }
+.iq-hero-icon { width: 112px; height: 112px; flex-shrink: 0; position: relative; filter: drop-shadow(0 4px 2px #2d538721); }
+.iq-hero-icon::before, .iq-hero-icon::after { content: ""; position: absolute; width: 25%; height: 25%; background: center / contain no-repeat url('/art/star.webp'); z-index: 1; right: -4%; top: -3%; transform: rotate(15deg); }
+.iq-hero-icon::after { inset: auto auto 6% -9%; scale: .73; transform: rotate(-15deg); }
+.iq-intro { flex: 1; }
+.iq-intro h2, .iq-intro h1 { font-size: clamp(26px, 2.5vw, 33px); color: var(--ink); letter-spacing: -.65px; }
+.iq-intro p { font-size: 17px; color: var(--text); margin-top: 5px; }
+.iq-eyebrow { font-size: 15px; line-height: 1.3; color: var(--deep); margin-bottom: 7px; font-weight: 850; }
+.iq-meter { display: flex; gap: 12px; font-size: 15px; font-weight: 800; align-items: center; color: var(--deep,#215884); margin-top: 13px; }
+.iq-meter progress { height: 11px; width: min(34%, 185px); background: white; }
+.iq-meter progress::-webkit-progress-bar { background: #ffffffed; }
+.iq-hero-actions { display: flex; flex-direction: column; align-items: center; gap: 14px; }
+.iq-start { min-width: 173px; margin-bottom: 4px; }
+.iq-review { background: white; border-radius: 16px; padding: 6px 12px; color: #a25916; font-size: 15px; }
+.iq-chapters { margin-top: 28px; display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 26px var(--gap); }
+.iq-chapter { min-width: 0; display: flex; flex-direction: column; align-items: stretch; background: white; box-shadow: var(--shadow); border: 1px solid var(--border); border-radius: 23px; text-align: left; overflow: hidden; }
+.iq-chapter-art { position: relative; height: clamp(126px,10.3vw,150px); background: radial-gradient(ellipse at 56% 56%, #fff6, transparent 72%), linear-gradient(135deg,var(--light),var(--mid)); }
+.iq-chapter-art .art { position: absolute; top: 17%; left: 32%; width: 44%; height: 74%; filter: drop-shadow(0 4px 3px #22396c21); transition: transform .25s ease; }
+.iq-chapter-art span { position: absolute; top: 13px; left: 13px; background: #fffd; color: var(--deep); font-weight: 850; border-radius: 16px; padding: 4px 11px; font-size: 14px; z-index: 1; }
+.iq-chapter-art i { position: absolute; background: var(--accent); width: 18px; height: 18px; top: 64%; left: 17%; transform: rotate(8deg); clip-path: polygon(50% 0,64% 35%,100% 50%,63% 65%,50% 100%,38% 65%,0 50%,37% 37%); opacity: .57; }
+.iq-chapter-art i:nth-of-type(2) { top: 30%; left: 80%; width: 21px; height: 21px; transform: rotate(-10deg); }
+.iq-chapter-art i:nth-of-type(3) { top: 69%; left: 77%; width: 9px; height: 9px; clip-path: none; border-radius: 50%; background: transparent; border: 3px solid var(--accent); }
+.iq-chapter-title { display: flex; align-items: center; justify-content: space-between; gap: 5px; margin: 15px 17px 10px; flex: 1; }
+.iq-chapter-title h2 { font-size: clamp(19px,1.55vw,23px); letter-spacing: -.35px; line-height: 1.19; }
+.iq-chapter-title svg { stroke-width: 2.8; color: var(--accent); }
+.iq-chapter-progress { display: flex; align-items: center; color: var(--muted); font-weight: 800; padding: 0 17px 16px; font-size: 14px; }
+.iq-chapter-progress i { width: 4px; height: 4px; background: #b0bdd1; margin-inline: 8px; border-radius: 50%; }
+.iq-chapter-progress span:last-child { margin-left: auto; font-size: 13px; }
+.iq-chapter-progress svg { margin-right: 5px; color: #0ca777; }
+.iq-source { font-size: 14px; color: var(--muted); text-align: center; margin: 35px 0 0; }
+.iq-source a { gap: 5px; }
+.iq-lesson-list { display: grid; gap: 17px; margin: 25px auto 0; }
+.iq-skill { display: flex; justify-content: space-between; align-items: center; gap: 12px; background: white; padding: 0 21px 0 0; border-radius: 22px; border: 1px solid var(--border); box-shadow: var(--shadow); }
+.iq-skill-main { display: flex; text-align: left; gap: 19px; padding: 17px 10px 17px 20px; align-items: center; border-radius: inherit; flex: 1; }
+.iq-number, .iq-play { display: grid; place-items: center; flex: none; color: var(--deep); width: 57px; height: 57px; background: var(--light); font: 800 27px/1 var(--display); border-radius: 18px; }
+.iq-play { height: 41px; width: 41px; color: var(--accent); border-radius: 50%; font-size: 18px; }
+.iq-skill-title { display: flex; flex-direction: column; flex: 1; gap: 6px; }
+.iq-skill-title strong { font-size: 23px; letter-spacing: -.4px; }
+.iq-skill-title > span { display: flex; gap: 13px; font-size: 14px; font-weight: 800; color: var(--muted); }
+.iq-skill-tools { display: flex; align-items: center; gap: 15px; }
+.iq-skill-tools button, .iq-guide-button { display: inline-flex; align-items: center; justify-content: center; border-radius: 16px; padding: 10px 14px; font-size: 15px; line-height: 1.4; gap: 7px; font-weight: 850; color: #995715; background: #fff4da; }
+.iq-skill-tools svg, .iq-guide-button svg { color: #e99718; }
+.iq-skill-tools .iq-retry-link { color: var(--blue-dark); background: var(--soft-blue); }
+.iq-retry-link svg { color: inherit; }
+.iq-chapter-controls { margin-top: 27px; display: flex; justify-content: space-between; font-size: 16px; }
+.iq-chapter-controls button:only-child:last-child { margin-inline: auto; }
+.iq-guide.modal { width: min(94vw,525px); }
+.iq-guide.modal h2 { padding-right: 27px; margin-bottom: 18px; line-height: 1.2; }
+.iq-guide-rule { padding: 17px; background: #fff6db; color: #835116; display: flex; gap: 10px; border-radius: 18px; font-size: 17px; }
+.iq-guide-rule svg { color: #c97800; fill: #ffdc7b; }
+.iq-guide h3 { font-size: 22px; margin-block: 21px 6px; }
+.iq-guide .modal-content > p { font-size: 17px; color: var(--text); }
+.iq-guide-controls { margin-top: 24px; display: flex; align-items: center; justify-content: space-between; }
+.iq-guide-controls .primary { font-size: 16px; min-height: 47px; }
+.iq-session .session-card { padding: 27px 28px 18px; }
+.iq-session .question-line h1 { font-size: clamp(25px,2.36vw,32px); max-width: 740px; }
+.iq-session .iq-guide-button { display: flex; margin: 15px auto 0; background: var(--soft-blue); color: var(--blue-dark); padding-block: 9px; }
+.iq-session .iq-guide-button svg { color: var(--blue); }
+.iq-session .coach-text strong { flex-wrap: wrap; }
+.iq-hear-solution { display: inline-flex; align-items: center; gap: 5px; border-radius: 14px; padding: 6px 10px; margin-left: 7px; background: #fffe; font: 850 14px/1.15 var(--body); color: #0e8058; }
+.iq-board { display: flex; align-items: center; flex-direction: column; justify-content: space-evenly; gap: 23px; min-height: 330px; margin-block: 16px 28px; animation: pop-in .22s ease; }
+.iq-scene { display: flex; width: 100%; align-items: center; justify-content: center; min-height: clamp(140px, 21vh, 201px); }
+.iq-options { width: min(100%, 652px); display: flex; gap: 20px; justify-content: center; }
+.iq-options .answer-choice { --num: 52px; --piece: 71px; flex: 1; flex-direction: column; gap: 5px; max-width: 255px; min-width: 0; min-height: 99px; border-radius: 21px; padding: 11px 9px; }
+.no-scene .iq-options .answer-choice { min-height: 151px; --num: 68px; }
+.iq-options .answer-choice small { font-size: 15px; font-weight: 850; }
+.iq-word-answer { display: block; text-wrap: balance; text-align: center; font: 800 clamp(26px,3vw,38px)/1.16 var(--display); }
+.iq-options .single-mark { font-size: clamp(32px,5.2vw,46px); }
+.long-options { width: min(100%,760px); }
+.long-options .iq-word-answer { font-size: clamp(21px,2.32vw,30px); }
+.iq-session .coach { min-height: 88px; }
+@media (hover: hover) {
+  .iq-chapter:hover { box-shadow: 0 5px 0 var(--mid),0 8px 16px #0d3b7312; transform: translateY(-4px); }
+  .iq-chapter:hover .art { transform: rotate(-6deg) scale(1.07); }
+  .iq-skill-main:hover .iq-play { background: var(--accent); color: white; }
+  .iq-skill-tools button:hover, .iq-guide-button:hover, .iq-link:hover { filter: brightness(.96); }
+  .iq-source a:hover, .iq-back:hover, .iq-chapter-controls button:hover { text-decoration: underline; }
+}
+@media (max-height: 790px) and (min-width: 621px) {
+  .iq-board { min-height: 252px; margin-block: 18px 22px; }
+  .iq-session .session-card { padding-block: 21px 15px; }
+  .iq-options .answer-choice { min-height: 84px; }
+  .iq-session .coach { padding-block: 12px; }
+}
+@media (max-width: 1220px) {
+  .method-nav .method-label { display: none; }
+  .method-nav .method-short { display: block; font-size: 15px; font-weight: 850; white-space: nowrap; }
+  .library-shortcuts { gap: 11px; }
+  .library-shortcuts .book-shortcut { min-height: 40px; padding-inline: 9px; font-size: 14px; }
+  .library-shortcuts .practice-link { font-size: 15px; }
+  .iq-chapter-progress { font-size: 13px; padding-inline: 13px; }
+}
+@media (max-width: 1040px) {
+  .library-controls .practice-link { display: none; }
+  .iq-hero { padding: 24px; gap: 20px; }
+  .iq-hero-icon { width: 82px; height: 82px; }
+  .iq-intro p { font-size: 16px; }
+  .iq-chapters { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .iq-start { min-width: 148px; padding-inline: 18px; min-height: 48px; }
+}
+@media (max-width: 960px) {
+  .method-nav button { flex-direction: column; padding-block: 6px; }
+  .method-nav .method-short { font-size: 14px; }
+  .method-nav .method-icon { width: 34px; height: 34px; }
+  .library-controls { flex-wrap: wrap; }
+  .library-shortcuts { flex-basis: 100%; justify-content: flex-start; }
+  .library-shortcuts .book-shortcut { margin: 0; }
+  .library-shortcuts .practice-link { margin-left: auto; display: inline-flex; }
+  .iq-skill { padding-right: 15px; }
+  .iq-skill-main { padding: 14px 1px 14px 14px; gap: 13px; }
+  .iq-number { font-size: 24px; width: 48px; height: 48px; border-radius: 15px; }
+  .iq-skill-title strong { font-size: 21px; }
+  .iq-skill-tools button { padding: 9px 12px; font-size: 14px; }
+  .iq-skill-tools { gap: 7px; }
+}
+@media (max-width: 760px) {
+  .iq-hero { display: grid; grid-template-columns: 68px 1fr; padding: 19px 22px; gap: 18px; border-radius: 22px; }
+  .iq-hero-icon { width: 68px; height: 68px; }
+  .iq-intro h1, .iq-intro h2 { font-size: 25px; }
+  .iq-intro p { font-size: 15px; }
+  .iq-hero-actions { grid-column: 1 / -1; }
+  .iq-start { width: 100%; font-size: 17px; }
+  .iq-chapters { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 19px 14px; }
+  .iq-age-tag { font-size: 13px; padding: 8px 11px; }
+  .iq-session .session-card { padding-inline: 16px; }
+  .iq-options { gap: 11px; }
+  .iq-options .answer-choice { padding-inline: 7px; }
+  .long-options .iq-word-answer { font-size: 23px; }
+}
+@media (max-width: 620px) {
+  .method-nav { grid-template-columns: 1fr 1.18fr .7fr .91fr .97fr 1.26fr; }
+  .method-nav .iq-nav { display: none; }
+  .method-nav .method-short { font-size: clamp(9px, 2.67vw, 13.5px); }
+  .method-nav .method-icon { width: 31px; height: 31px; }
+  .home-page .section-line .iq-link { display: inline-flex; gap: 5px; padding: 3px 7px; min-height: 35px; font-size: 14px; border-radius: 11px; }
+  .home-page .iq-link .iq-icon { width: 24px; height: 24px; }
+  .home-page .iq-link .lucide { display: none; }
+  .home-page .home-section .section-line { column-gap: 3px; }
+  .home-page .home-section .section-line h2 { font-size: clamp(22px, 6.72vw, 27px); }
+  .library-shortcuts, .practice-sheets-link { gap: 8px; justify-content: space-between; }
+  .library-shortcuts .practice-link { display: none; }
+  .library-shortcuts .book-shortcut, .practice-sheets-link .book-shortcut { font-size: 13px; min-height: 40px; padding: 5px 7px; gap: 4px; }
+  .library-shortcuts .iq-icon, .practice-sheets-link .iq-icon { width: 24px; height: 24px; }
+  .practice-sheets-link .lucide { display: none; }
+  .iq-library { padding-top: 20px; }
+  .iq-library .section-line { gap: 8px; }
+  .iq-library > .section-line h1 { font-size: clamp(24px,7vw,30px); }
+  .iq-library > .section-line .rays { display: none; }
+  .iq-back { font-size: 14px; gap: 4px; }
+  .iq-age-tag { font-size: 12px; padding: 6px 9px; gap: 5px; }
+  .iq-age-tag svg { display: none; }
+  .iq-hero { padding: 17px 16px; grid-template-columns: 55px minmax(0,1fr); gap: 12px; border-radius: 19px; }
+  .iq-hero-icon { width: 55px; height: 55px; }
+  .iq-intro h1, .iq-intro h2 { font-size: 21px; letter-spacing: -.3px; }
+  .iq-intro p { font-size: 14px; margin-top: 3px; }
+  .iq-eyebrow { font-size: 12px; margin-bottom: 4px; }
+  .iq-meter { font-size: 13px; gap: 7px; margin-top: 8px; }
+  .iq-meter span { overflow-wrap: anywhere; }
+  .iq-meter b { white-space: nowrap; }
+  .iq-meter progress { height: 8px; flex: 1; min-width: 36px; }
+  .iq-start { min-height: 43px; font-size: 16px; }
+  .iq-chapters { margin-top: 19px; gap: 16px 12px; }
+  .iq-chapter { border-radius: 18px; }
+  .iq-chapter-art { height: clamp(112px, 28vw, 132px); }
+  .iq-chapter-art .art { top: 28%; width: 53%; height: 63%; left: 24%; }
+  .iq-chapter-art span { top: 9px; left: 9px; padding: 3px 8px; font-size: 12px; }
+  .iq-chapter-art i { left: 12%; top: 55%; width: 13px; height: 13px; }
+  .iq-chapter-art i:nth-of-type(2) { left: 76%; top: 21%; width: 16px; height: 16px; }
+  .iq-chapter-title { margin: 13px 12px 8px; }
+  .iq-chapter-title h2 { font-size: clamp(16px, 4.38vw,19px); }
+  .iq-chapter-title .lucide { width: 16px; }
+  .iq-chapter-progress { padding: 0 12px 13px; font-size: 12.5px; }
+  .iq-chapter-progress span:last-child { display: none; }
+  .iq-skill { gap: 0; flex-wrap: wrap; border-radius: 18px; padding-right: 0; }
+  .iq-lesson-list { gap: 14px; margin-top: 18px; }
+  .iq-skill-main { gap: 10px; padding: 14px 13px 10px; flex: 0 0 100%; }
+  .iq-skill-title strong { font-size: 19px; }
+  .iq-skill-title > span { font-size: 13px; align-items: center; gap: 8px; }
+  .iq-number { width: 38px; height: 42px; font-size: 21px; border-radius: 13px; }
+  .iq-play { width: 33px; height: 33px; font-size: 15px; }
+  .iq-skill-tools { flex: 1; margin-inline: 14px; padding-block: 8px; border-top: 1px solid #e9eef7; justify-content: end; }
+  .iq-skill-tools button { font-size: 13.5px; padding: 6px 11px; border-radius: 11px; }
+  .iq-skill-main .best-stars .lucide { width: 14px; }
+  .iq-chapter-controls { font-size: 14px; }
+  .iq-chapter-controls button { gap: 5px; }
+  .iq-source { margin-top: 22px; font-size: 13px; }
+  .iq-guide-rule, .iq-guide .modal-content > p { font-size: 15px; }
+  .iq-session { padding-top: 15px; }
+  .iq-session .session-bar { margin-bottom: 18px; }
+  .iq-session .track-title .level-mark { display: none; }
+  .iq-session .session-card { padding: 19px 12px 14px; }
+  .iq-session .question-line h1 { font-size: clamp(20px, 5.5vw, 25px); }
+  .iq-session .question-line { gap: 7px; }
+  .iq-board { gap: 18px; min-height: 241px; margin-block: 16px 23px; }
+  .iq-board.no-scene { min-height: 186px; }
+  .iq-scene { min-height: 135px; }
+  .iq-options .answer-choice { --num: 41px; --piece: 64px; min-height: 77px; padding: 8px 5px; border-radius: 16px; }
+  .no-scene .iq-options .answer-choice { min-height: 116px; --num: 53px; }
+  .iq-word-answer { font-size: clamp(19px, 5.4vw, 26px); white-space: nowrap; }
+  .iq-options.long-options { flex-direction: column; gap: 11px; width: 100%; }
+  .iq-options.long-options .answer-choice { min-height: 51px; width: 100%; max-width: none; border-radius: 14px; }
+  .iq-options.long-options .iq-word-answer { font-size: 21px; }
+  .iq-options .answer-choice small { font-size: 13px; }
+  .iq-session .iq-guide-button { font-size: 14px; padding: 8px 12px; margin-top: 12px; border-radius: 12px; }
+  .iq-hear-solution { font-size: 12px; padding: 6px 8px; margin-left: 0; }
+  .iq-session .coach-good .coach-text strong { gap: 4px; }
+}
+@media (max-width: 380px) {
+  .home-page #topics-title .rays, .library-shortcuts .book-shortcut .lucide { display: none; }
+  .home-page .section-line .iq-link { font-size: 12px; }
+  .library-shortcuts .book-shortcut, .practice-sheets-link .book-shortcut { font-size: 12px; }
+  .iq-hero { grid-template-columns: 1fr; }
+  .iq-hero-icon { display: none; }
+  .iq-age-tag { font-size: 11px; padding: 6px; }
+  .iq-back { font-size: 13px; }
+  .iq-chapter-title svg { display: none; }
+  .iq-session .session-card { padding-inline: 9px; }
+  .iq-hear-solution { margin-top: 4px; display: flex; }
+}
